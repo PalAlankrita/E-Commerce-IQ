@@ -219,29 +219,6 @@ def main() -> None:
     selected_view = st.sidebar.radio("Navigation Menu", nav_options, index=current_nav_idx)
     st.session_state.selected_nav = selected_view
 
-    st.sidebar.markdown("---")
-
-    # Advanced Engineering Stages Expander (Preserves all 11 technical stages)
-    with st.sidebar.expander("🔬 Technical Stages (1–11)", expanded=False):
-        stage_nav = st.selectbox(
-            "Select Technical Stage",
-            [
-                "None (Use Menu Above)",
-                "Stage 1: Foundation Schema & ORM",
-                "Stage 2: Synthetic Dataset & Anomaly",
-                "Stage 3: Sales & Revenue Analytics",
-                "Stage 4: Product Performance & Margins",
-                "Stage 5: Customer Retention & LTV",
-                "Stage 6: Reviews & VADER Sentiment",
-                "Stage 7: Returns & Refund Dollar Leakage",
-                "Stage 8: August Collapse Diagnosis",
-                "Stage 9: Natural Language Text-to-SQL",
-                "Stage 10: AI Executive Interpretation",
-                "Stage 11: Corporate BI Interface"
-            ],
-            index=0
-        )
-
     # Sidebar Footer with Founder Attribution
     st.sidebar.markdown(
         f"""
@@ -253,51 +230,6 @@ def main() -> None:
         """,
         unsafe_allow_html=True
     )
-
-    # Route based on technical stage override if selected
-    if stage_nav and stage_nav != "None (Use Menu Above)":
-        if "Stage 1" in stage_nav:
-            from ui.views.foundation_view import render_foundation_page
-            render_foundation_page(db)
-            return
-        elif "Stage 2" in stage_nav:
-            from ui.views.dataset_view import render_dataset_page
-            render_dataset_page(db)
-            return
-        elif "Stage 3" in stage_nav:
-            from ui.views.sales_view import render_sales_page
-            render_sales_page(db, interpreter)
-            return
-        elif "Stage 4" in stage_nav:
-            from ui.views.products_view import render_products_page
-            render_products_page(db, interpreter)
-            return
-        elif "Stage 5" in stage_nav:
-            from ui.views.customers_view import render_customers_page
-            render_customers_page(db, interpreter)
-            return
-        elif "Stage 6" in stage_nav:
-            from ui.views.reviews_view import render_reviews_page
-            render_reviews_page(db, interpreter)
-            return
-        elif "Stage 7" in stage_nav:
-            from ui.views.returns_view import render_returns_page
-            render_returns_page(db, interpreter)
-            return
-        elif "Stage 8" in stage_nav:
-            from ui.views.diagnosis_view import render_diagnosis_page
-            render_diagnosis_page(db, interpreter)
-            return
-        elif "Stage 9" in stage_nav:
-            render_copilot_chat(query_engine)
-            return
-        elif "Stage 10" in stage_nav:
-            from ui.views.interpretation_view import render_interpretation_page
-            render_interpretation_page(db, interpreter)
-            return
-        elif "Stage 11" in stage_nav:
-            render_overview_view(db, interpreter)
-            return
 
     # Standard Main Navigation Routing
     if selected_view == "🏠 Home":
