@@ -82,13 +82,13 @@ def init_app() -> None:
     st.markdown(
         """
         <meta name="title" content="E-Commerce IQ | Executive BI & Decision Intelligence Platform">
-        <meta name="description" content="Conversational BI, Shoplytic Copilot, deterministic financial analytics, and SKU unit economics for e-commerce founders and operators by Alankrita Paul.">
-        <meta name="keywords" content="E-Commerce IQ, Shoplytic, Business Intelligence, Shopify Analytics, Decision Intelligence, Alankrita Paul, Ecommerce BI">
-        <meta name="author" content="Alankrita Paul">
+        <meta name="description" content="Conversational BI, Shoplytic Copilot, deterministic financial analytics, and SKU unit economics for e-commerce founders and operators by Alankrita Pal.">
+        <meta name="keywords" content="E-Commerce IQ, Shoplytic, Business Intelligence, Shopify Analytics, Decision Intelligence, Alankrita Pal, Ecommerce BI">
+        <meta name="author" content="Alankrita Pal">
         <meta property="og:type" content="website">
         <meta property="og:title" content="E-Commerce IQ | Executive BI Platform">
-        <meta property="og:description" content="AI Decision Intelligence & Deterministic Financial Analytics for E-Commerce Founders by Alankrita Paul.">
-        <meta property="og:image" content="https://raw.githubusercontent.com/AlankritaPaul/E-Commerce-IQ/main/docs/images/app_logo.png">
+        <meta property="og:description" content="AI Decision Intelligence & Deterministic Financial Analytics for E-Commerce Founders by Alankrita Pal.">
+        <meta property="og:image" content="https://raw.githubusercontent.com/PalAlankrita/E-Commerce-IQ/main/docs/images/app_logo.png">
         """,
         unsafe_allow_html=True
     )
@@ -223,7 +223,7 @@ def main() -> None:
     st.sidebar.markdown(
         f"""
         <div style="text-align: center; margin-top: 1.5rem; padding: 0.8rem 0; border-top: 1px solid {theme['border_color']};">
-            <div style="font-size: 0.82rem; font-weight: 700; color: {theme['text_color']};">Crafted by Alankrita Paul</div>
+            <div style="font-size: 0.82rem; font-weight: 700; color: {theme['text_color']};">Crafted by Alankrita Pal</div>
             <div style="font-size: 0.72rem; color: {theme['secondary_text']};">Founder & Lead Architect</div>
             <div style="font-size: 0.68rem; color: #10B981; margin-top: 4px;">● System Active (4,061 Orders)</div>
         </div>

@@ -81,8 +81,8 @@ def render_terms_page() -> None:
             f"""
             #### 5. Intellectual Property & Founder Attribution
             - **Project**: E-Commerce IQ
-            - **Founder & Lead Architect**: **Alankrita Paul**
-            - **Repository**: [github.com/AlankritaPaul/E-Commerce-IQ](https://github.com/AlankritaPaul/E-Commerce-IQ)
+            - **Founder & Lead Architect**: **Alankrita Pal**
+            - **Repository**: [github.com/PalAlankrita/E-Commerce-IQ](https://github.com/PalAlankrita/E-Commerce-IQ)
             - **License**: MIT License — open, auditable, and extensible for modern e-commerce decision intelligence.
             """
         )
